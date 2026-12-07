@@ -1,0 +1,8 @@
+{
+  "profile": "direct_fp32_checkpoint_read_and_write",
+  "historical_score_revalidated": false,
+  "native_gpu_revalidated": false,
+  "scale_arrays_changed": false,
+  "historical_bf16_compatibility": "explicit CPU readback=bf16 only; not default",
+  "original_archive": "replayssm-b1-9b-historical-bf16-readback.zip"
+}

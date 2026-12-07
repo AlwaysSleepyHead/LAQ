@@ -1,0 +1,106 @@
+{
+  "model": "Qwen3.5-9B",
+  "weights_dtype": "bfloat16",
+  "rounds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "questions_per_round": 30,
+  "state_payload": "signed packed INT4",
+  "qmin": -8,
+  "qmax": 7,
+  "D": 16,
+  "scale_dtype": "float32",
+  "pre_quantization_dtype": "float32",
+  "reconstruction_dtype": "bfloat16",
+  "g32_decoder_layers": [
+    2,
+    4,
+    5,
+    6,
+    14,
+    17,
+    21
+  ],
+  "g128_decoder_layers": [
+    0,
+    1,
+    8,
+    9,
+    10,
+    12,
+    13,
+    16,
+    18,
+    20,
+    22,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30
+  ],
+  "readout_refit_decoder_layers": [
+    14,
+    21
+  ],
+  "b1_refit_decoder_layers": [
+    2,
+    4,
+    5,
+    6,
+    14,
+    17,
+    21
+  ],
+  "historical_devices": 3,
+  "tensor_parallel_per_server": 1,
+  "max_running_requests": 8,
+  "cache_slots": 16,
+  "context_length": 262144,
+  "chunked_prefill_size": 4096,
+  "cuda_graph_batch_sizes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "ring_dtype": {
+    "d": "float16",
+    "k": "float16",
+    "g": "float32"
+  },
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 65536,
+    "ignore_eos": false,
+    "stop_on_final_answer": false
+  },
+  "question_seed": "20261014 + 1000 * round + question_id",
+  "server_seed": "20261014 + 1000 * round",
+  "sr_seed": "910000 + round",
+  "calibration_fq_weight": 0.5,
+  "b1_log_step_regularization": 0.01,
+  "b1_effective_step_bound": 1.5,
+  "b1_search_multipliers": [
+    1.1,
+    1.05
+  ],
+  "b1_candidate_columns_per_head": 8,
+  "b1_clip_recurrence_threshold": 0.25,
+  "automatic_retry": false,
+  "historical_task_manifest_sha256": "ab810252899965e557d1edbedbf9b8a0e8cd43003a796929f31425612a975da3",
+  "strict_extractor_sha256": "e9c15f1830becb19d804ad2c6b755db5a68e9cad85f01faf141945d01caa219b"
+}

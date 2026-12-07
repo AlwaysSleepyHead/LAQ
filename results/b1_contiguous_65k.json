@@ -1,0 +1,53 @@
+{
+  "r0": {
+    "correct": 24,
+    "incorrect_extracted": 0,
+    "extraction_failed": 6,
+    "exact_match_rate": 0.8,
+    "extraction_rate": 0.8,
+    "capped": 5,
+    "EOS": 25,
+    "mean_output_tokens": 34370.13333333333
+  },
+  "r1": {
+    "correct": 25,
+    "incorrect_extracted": 2,
+    "extraction_failed": 3,
+    "exact_match_rate": 0.8333333333333334,
+    "extraction_rate": 0.9,
+    "capped": 3,
+    "EOS": 27,
+    "mean_output_tokens": 34044.9
+  },
+  "r2": {
+    "correct": 24,
+    "incorrect_extracted": 2,
+    "extraction_failed": 4,
+    "exact_match_rate": 0.8,
+    "extraction_rate": 0.8666666666666667,
+    "capped": 4,
+    "EOS": 26,
+    "mean_output_tokens": 33735.7
+  },
+  "r3": {
+    "correct": 25,
+    "incorrect_extracted": 4,
+    "extraction_failed": 1,
+    "exact_match_rate": 0.8333333333333334,
+    "extraction_rate": 0.9666666666666667,
+    "capped": 1,
+    "EOS": 29,
+    "mean_output_tokens": 31399.0
+  },
+  "total": {
+    "correct": 98,
+    "incorrect_extracted": 8,
+    "extraction_failed": 14,
+    "exact_match_rate": 0.8166666666666667,
+    "extraction_rate": 0.8833333333333333,
+    "capped": 13,
+    "EOS": 107,
+    "mean_output_tokens": 33387.433333333334
+  },
+  "scope": "Strict final-channel automatic exact match, not contextual content review"
+}

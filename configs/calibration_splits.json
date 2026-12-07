@@ -1,0 +1,1 @@
+{"train": ["text_narrativeqa_group0_fit_0", "math_gsm8k_train_2508"], "dev": ["text_narrativeqa_group1_fit_0", "math_gsm8k_train_3873"], "heldout": ["text_narrativeqa_group0_fit_1", "math_gsm8k_train_5996"]}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "syntax_checked_python_files": 1849,
+  "sensitive_patterns_found": [],
+  "checkpoint_archives_verified": 3,
+  "historical_score_summary_verified": true,
+  "cpu_tests": {
+    "passed": 56,
+    "command": "python -m pytest -q",
+    "scope": "Explicit historical moments/objective parity; corrected overflow-only clipping and fit/score/CLI data-integrity checks; default FP32 reconstruction; artifact equality; reference readout; FP32 actual Python writeback wrappers with mocked kernels, metadata-only routing, fast-path reachability, eta consistency, public FP32 reconstruction defaults, custom DUAL configurations, integer-overflow rejection and unified DUAL signed [-8,7] range; vendor and overlay fallback grouped metadata, invalid padding, combined metadata-only event schedule, affine mixed-group zero state, unique resident-storage accounting"
+  },
+  "native_gpu_revalidation": false,
+  "full_aime_rerun": false,
+  "license_for_new_research_code": "AUTHOR_DECISION_PENDING"
+}

@@ -1,0 +1,41 @@
+{
+  "parent96.npz": {
+    "original_container_sha256": "c499a547ea39cbb175c553934fe03995722242ae9ea9d482d056630c51cd530a",
+    "public_container_sha256": "0c3489483b7bf2c9ff1a491fbbf00226a84c03dc63ed5337d2ea2eb56090a262",
+    "numeric_array_sha256": {
+      "scale_v": "69ac52be65ecf7484d8603b9f1ffe62bdd2d32f3d6c2d59f896a0ca66c52b583",
+      "scale_k": "23139d3e3b3a78b5b4fb802eff0f4c820fe362d257716d3c76a08e269597af30",
+      "zero_point_v": "a6619f482fee91a315f76cdcd8705d39b6ce11077c435ccc696142e130c27762",
+      "key_group_map": "7a21834673d4f7560564872c4709adfe73964767e25d8410beca656902516b52",
+      "decoder_layer_ids": "5a3ac876c23be5e5e621b7a2c0c71804082b11cf3f06f41e6ea82724c06a73b4",
+      "layer_group_sizes": "0ad112b225fb9b41e74d179d2faea8aa04c651e12c9faec174c9ddb650e87f55"
+    },
+    "modification": "Only numeric arrays retained. Parent receives explicit contiguous group map; original parent omitted that redundant field."
+  },
+  "b1_98.npz": {
+    "original_container_sha256": "12e57256d6484dd0642140c8ba31161c4000f5ac8c3e386b0de3b770231eabea",
+    "public_container_sha256": "f8dfe7cae4f1f5db554832d2aa0a08acedd03986f562bbe8db40cbb87ddaacfc",
+    "numeric_array_sha256": {
+      "scale_v": "1bf29d15d07a037e664762f375fc716d238d3c6db947293084cc7f5d704b546c",
+      "scale_k": "282062a2e983e4efecd6d39727acec9feda1c96f6feab215593f668618afafde",
+      "zero_point_v": "a6619f482fee91a315f76cdcd8705d39b6ce11077c435ccc696142e130c27762",
+      "key_group_map": "7a21834673d4f7560564872c4709adfe73964767e25d8410beca656902516b52",
+      "decoder_layer_ids": "5a3ac876c23be5e5e621b7a2c0c71804082b11cf3f06f41e6ea82724c06a73b4",
+      "layer_group_sizes": "0ad112b225fb9b41e74d179d2faea8aa04c651e12c9faec174c9ddb650e87f55"
+    },
+    "modification": "Only numeric arrays retained. Parent receives explicit contiguous group map; original parent omitted that redundant field."
+  },
+  "mixed_pre_readout.npz": {
+    "original_container_sha256": "efb1e55385a2d6839c1d62dfde76e25908b25fedccd88e2061eadd3a429a4a6c",
+    "public_container_sha256": "96fdb24bfdeab01059605781e456650dcaf618d1664d2812dd816b29320f7c8e",
+    "numeric_array_sha256": {
+      "scale_v": "bc32ec70ba0292ce2be316a6a54176aa57ae97b0b673053fa3dc5de68af8899a",
+      "scale_k": "92f8ca4ebe8948a9f9082827457d6823ae7399c433ab6e09a64a70b4c9efb07e",
+      "zero_point_v": "a6619f482fee91a315f76cdcd8705d39b6ce11077c435ccc696142e130c27762",
+      "key_group_map": "7a21834673d4f7560564872c4709adfe73964767e25d8410beca656902516b52",
+      "decoder_layer_ids": "5a3ac876c23be5e5e621b7a2c0c71804082b11cf3f06f41e6ea82724c06a73b4",
+      "layer_group_sizes": "0ad112b225fb9b41e74d179d2faea8aa04c651e12c9faec174c9ddb650e87f55"
+    },
+    "modification": "Private metadata removed; explicit contiguous Key group map added."
+  }
+}

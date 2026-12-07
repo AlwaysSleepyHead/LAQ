@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "fp32_writeback_interfaces": [
+    "Python dispatcher",
+    "grouped Triton wrapper",
+    "C++ input validation",
+    "CUDA typed packer",
+    "FP32 fused commit condition"
+  ],
+  "metadata_only_quantizer_not_launched": true,
+  "no_downcast_to_bf16": true,
+  "extension_cache_source_fingerprinted": true,
+  "cpp_signed_range": [
+    -8,
+    7
+  ],
+  "eta_fit_score_cli_consistent": true,
+  "cpu_tests_passed": 26,
+  "native_gpu_compiled": false,
+  "native_gpu_tested": false,
+  "aime_rerun": false
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "fixes": [
+    "explicit overflow predicate for stable_columns frequency and clipping loss",
+    "score calls validate_data, inherited by CLI evaluate"
+  ],
+  "tests_passed": 19,
+  "regressions": [
+    "in-range roundtrip noise gives zero eligible columns and zero clipping",
+    "exact bounds are not overflow; real signed overflow preserved",
+    "fit and score reject missing branches and stages",
+    "CLI evaluate rejects incomplete input without writing report"
+  ],
+  "historical_scale_archives_changed": false,
+  "refit_search_bitwise_historical_parity_claim": false,
+  "native_gpu_revalidation": false,
+  "full_aime_rerun": false
+}
