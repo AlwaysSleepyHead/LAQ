@@ -42,7 +42,7 @@ or mixed-bit checkpoint payload. See [the complete numerical contract](docs/METH
 | B1 contiguous | 24 | 25 | 24 | 25 | **98** |
 
 B1 has 8 extracted wrong answers, 14 extraction failures, and 13 generations reaching
-the token cap. Its parent has 96/120; the same-protocol FP32 reference has 102/120.
+the token cap.the same-protocol FP32 reference has 102/120.
 The recorded +2 over the parent is a point estimate on repeatedly evaluated questions,
 not proof of statistically significant superiority. Four rounds reuse the same 30 questions.
 
